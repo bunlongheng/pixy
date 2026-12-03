@@ -27,7 +27,8 @@ body {
 }
 
 body {
-    background: #e8eaf0;
+    /* Same as the top toolbar: iOS 26 Safari tints the status bar from body. */
+    background: #eef1f6;
     color: #1d1d1f;
     font-family:
         "Comic Neue",
